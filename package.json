@@ -19,7 +19,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "plist": "^6.0.0"
+    "plist": "^6.0.2"
   },
   "type": "module",
   "engines": {
